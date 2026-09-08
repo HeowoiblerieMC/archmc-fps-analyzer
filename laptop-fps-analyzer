@@ -8,3 +8,4 @@ print("=== FPS Analyzer ===")
 print(f"Average FPS: {average:.2f}")
 print(f"Best FPS: {max(fps)}")
 print(f"Worst FPS: {min(fps)}")
+
